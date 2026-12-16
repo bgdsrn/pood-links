@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["255F8D9MY6.com.bgdsrn.pood"],
+        "components": [
+          { "/": "/log" },
+          { "/": "/log/*" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6799385069">
+<title>Log your result in Pood</title>
+<style>
+  :root { color-scheme: light dark; --gold: #c9a227; }
+  body { font: 17px/1.4 -apple-system, system-ui, sans-serif; margin: 0; min-height: 100vh;
+         display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box; }
+  main { max-width: 360px; }
+  h1 { font-size: 28px; margin: 0 0 8px; }
+  p { opacity: .7; margin: 0 0 28px; }
+  a.btn { display: block; padding: 14px; border-radius: 14px; text-decoration: none; font-weight: 600; margin-bottom: 12px; }
+  .primary { background: var(--gold); color: #000; }
+  .secondary { border: 1px solid color-mix(in srgb, currentColor 25%, transparent); color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Log your result</h1>
+  <p>Track your PRs with Pood. Your results stay on your phone.</p>
+  <a class="btn primary" id="open" href="repledger://pood/log">Open in Pood</a>
+  <a class="btn secondary" href="https://apps.apple.com/app/id6799385069">Get Pood on the App Store</a>
+</main>
+<script>
+  // /pood/log/<movement> → name the movement and deep-link straight to it.
+  var m = location.pathname.match(/^\/log\/([^\/?#]+)/);
+  if (m) {
+    var slug = m[1];
+    var name = decodeURIComponent(slug).replace(/-/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+    document.getElementById('title').textContent = 'Log your ' + name;
+    document.title = 'Log your ' + name + ' in Pood';
+    document.getElementById('open').href = 'repledger://pood/log/' + slug;
+  }
+</script>
+</body>
+</html>
