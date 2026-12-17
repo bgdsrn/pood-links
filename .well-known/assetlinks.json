@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bgdsrn.pood",
+      "sha256_cert_fingerprints": [
+        "7E:B3:05:B6:9A:72:A3:0D:E8:82:4C:B7:87:95:53:B7:A9:8A:65:51:FA:10:D9:FB:C4:99:F2:EE:2D:C8:2F:4C",
+        "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C"
+      ]
+    }
+  }
+]

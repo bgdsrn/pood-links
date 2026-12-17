@@ -22,9 +22,14 @@
   <h1 id="title">Log your result</h1>
   <p>Track your PRs with Pood. Your results stay on your phone.</p>
   <a class="btn primary" id="open" href="repledger://pood/log">Open in Pood</a>
-  <a class="btn secondary" href="https://apps.apple.com/app/id6799385069">Get Pood on the App Store</a>
+  <a class="btn secondary" id="store" href="https://apps.apple.com/app/id6799385069">Get Pood on the App Store</a>
 </main>
 <script>
+  if (/Android/i.test(navigator.userAgent)) {
+    var store = document.getElementById('store');
+    store.href = 'https://play.google.com/store/apps/details?id=com.bgdsrn.pood';
+    store.textContent = 'Get Pood on Google Play';
+  }
   // /pood/log/<movement> → name the movement and deep-link straight to it.
   var m = location.pathname.match(/^\/log\/([^\/?#]+)/);
   if (m) {
