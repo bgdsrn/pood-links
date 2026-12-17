@@ -5,6 +5,9 @@
       "namespace": "android_app",
       "package_name": "com.bgdsrn.pood",
       "sha256_cert_fingerprints": [
+        "6A:70:96:F5:53:BC:8A:EF:62:A2:73:19:CB:9A:0F:27:34:BE:86:81:EC:5E:34:D8:5E:6A:08:72:83:7B:11:34",
+        "85:56:FB:83:53:24:5F:8A:65:3A:B1:5F:7C:4B:F1:C9:B2:EA:8D:69:A9:D9:98:F9:73:93:03:3B:F4:22:E0:BC",
+        "9A:B4:AB:F0:F5:0A:0C:DF:93:E5:86:C5:07:A4:25:BC:9F:7F:40:3C:E5:2A:D3:17:88:C3:28:8F:6D:B5:B6:2D",
         "7E:B3:05:B6:9A:72:A3:0D:E8:82:4C:B7:87:95:53:B7:A9:8A:65:51:FA:10:D9:FB:C4:99:F2:EE:2D:C8:2F:4C",
         "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C"
       ]
